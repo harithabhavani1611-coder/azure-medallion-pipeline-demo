@@ -1,0 +1,8 @@
+order_id,order_date,customer_id,product,quantity,unit_price
+1001,2026-12-01,C001,Coffee Beans,2,499
+1002,2026-12-01,C002,Tea Box,1,299
+1002,2026-12-01,C002,Tea Box,1,299
+1003,2026-12-02,C003,Coffee Beans,3,499
+1004,2026-12-02,C004,,1,199
+1005,2026-12-03,C005,Tea Box,4,299
+1006,2026-12-03,C001,Mug,2,349
